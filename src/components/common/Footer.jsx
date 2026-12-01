@@ -111,7 +111,7 @@ const Footer = () => {
         <div className="border-t border-[#EAEAEA] py-4 sm:py-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
 
           <p className="text-[12px] text-[#6B6E7E]">
-            © 2026 Owner Builder. All rights reserved.
+            © 2026 Owner Builder Software. All rights reserved.
           </p>
 
           <div className="flex flex-wrap items-center gap-x-4 sm:gap-x-5 gap-y-1 text-[12px]">

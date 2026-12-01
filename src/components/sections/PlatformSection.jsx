@@ -33,13 +33,13 @@ const PlatformSection = () => {
           <p className="text-[#A9A5F5] text-[10px] sm:text-[14px] font-semibold uppercase tracking-[1.5px] mb-3">Confidence through clarity</p>
 
           <h2 className="font-['Georgia',serif] text-[26px] sm:text-[30px] md:text-[34px] lg:text-[38px] font-normal leading-[1.15] text-white max-w-[640px]">
-            <SplitText text="A platform, not a promise of" />{" "}
+            <SplitText text="A platform, Time Saver & Answered Questions." />{" "}
             <br className="hidden sm:block" />
-            <SplitText text="shortcuts." delay={0.45} />
+            {/* <SplitText text="shortcuts." delay={0.45} /> */}
           </h2>
 
           <p className="text-white/80 text-[12px] sm:text-[15px] leading-[1.7] mt-5 max-w-[660px]">
-            Good decisions need good information. Owner Builder supports an
+            Good decisions need good information. Owner Builder Software supports an
             organized process while you stay in control of your project and
             your professional team.
           </p>

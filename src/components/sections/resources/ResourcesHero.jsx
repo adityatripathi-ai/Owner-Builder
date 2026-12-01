@@ -46,12 +46,12 @@ const ResourcesHero = () => {
              This library presents proposed editorial content for review and consideration. All content is intended to provide helpful insights and practical information for owner builders.
             </p>
 
-            <Link
+            {/* <Link
               to="/"
               className="inline-flex items-center gap-2 text-[#20244F] text-[11px] sm:text-[13px] font-medium mt-3 hover:text-[#7771D5] transition-colors"
             >
               Preview library / Not a download archive
-            </Link>
+            </Link> */}
           </motion.div>
 
         </div>

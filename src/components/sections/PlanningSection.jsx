@@ -4,7 +4,12 @@ import { motion } from "framer-motion";
 import featureIcon1 from "../../assets/icons/Vector-7.png";
 import featureIcon2 from "../../assets/icons/Vector-8.png";
 import featureIcon3 from "../../assets/icons/Vector-9.png";
-import { SplitText, FloatingOrbs, TiltCard } from "../common/Animations";
+
+import {
+  SplitText,
+  FloatingOrbs,
+  TiltCard,
+} from "../common/Animations";
 
 const steps = [
   {
@@ -32,10 +37,12 @@ const steps = [
 
 const PlanningSection = () => {
   return (
-    <section className="relative w-full bg-[#20244F] overflow-hidden">
+    <section className="relative w-full bg-[#20244F] overflow-hidden px-5 sm:px-8 lg:px-10 py-14 sm:py-16 lg:py-20">
+
+      {/* BACKGROUND ANIMATION - SAME */}
       <FloatingOrbs />
 
-      <div className="relative z-10 max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 py-12 sm:py-14 md:py-16">
+      <div className="relative z-10 max-w-[1200px] mx-auto">
 
         {/* HEADING */}
         <motion.div
@@ -43,18 +50,19 @@ const PlanningSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
+          className="mb-8 sm:mb-10"
         >
-          <p className="text-[#A9A5F5] text-[10px] sm:text-[14px] font-semibold uppercase tracking-[1.5px] mb-3">
+          <p className="text-white/70 text-[12px] sm:text-[15px] font-semibold uppercase tracking-[1.5px] mb-4">
             A practical rhythm
           </p>
 
-          <h2 className="font-['Georgia',serif] text-[26px] sm:text-[30px] md:text-[34px] lg:text-[38px] font-normal leading-[1.15] text-white max-w-[600px]">
+          <h2 className="font-serif text-white text-[28px] sm:text-[36px] lg:text-[44px] leading-[1.12] tracking-[-0.01em] font-normal">
             <SplitText text="From a plan to a place to call home." />
           </h2>
         </motion.div>
 
         {/* STEP CARDS */}
-        <motion.div
+        <motion.ul
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
@@ -64,7 +72,7 @@ const PlanningSection = () => {
               transition: { staggerChildren: 0.15 },
             },
           }}
-          className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 mt-7 sm:mt-8"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5"
         >
           {steps.map((step) => (
             <TiltCard
@@ -76,15 +84,16 @@ const PlanningSection = () => {
               }}
               transition={{ duration: 0.6 }}
               whileHover="hover"
-              className="bg-white rounded-[4px] p-5 sm:p-6 min-h-[125px] flex flex-col justify-between"
+              className="bg-white rounded-md p-5 sm:p-6 h-full transition-shadow duration-300 hover:shadow-md"
             >
-              <div className="flex items-center justify-between mb-5">
+              {/* ICON & STAGE */}
+              <div className="flex items-start justify-between gap-3">
 
-                {/* ICON ANIMATION */}
+                {/* ICON ANIMATION - SAME */}
                 <motion.img
                   src={step.icon}
-                  alt={`${step.title} icon`}
-                  className="w-5 h-5 object-contain"
+                  alt=""
+                  className="h-5 w-5 object-contain"
                   style={{ transformPerspective: 400 }}
                   variants={{
                     hover: {
@@ -98,23 +107,24 @@ const PlanningSection = () => {
                   }}
                 />
 
-                <span className="text-[#94929d] text-[12px] tracking-wider">
+                {/* STAGE LABEL */}
+                <span className="text-[#9A9AAE] text-[10px] sm:text-[11px] font-semibold uppercase tracking-[1.5px] text-right">
                   {step.number}
                 </span>
               </div>
 
-              <div>
-                <h3 className="text-[#20244F] text-[13px] sm:text-[15px] font-semibold leading-snug mb-2">
-                  {step.title}
-                </h3>
+              {/* CARD CONTENT */}
+              <h3 className="mt-6 text-[#20244F] text-[13px] sm:text-[16px] font-semibold leading-[1.3]">
+                {step.title}
+              </h3>
 
-                <p className="text-[#666666] text-[11px] sm:text-[14px] leading-[1.6]">
-                  {step.description}
-                </p>
-              </div>
+              <p className="mt-2 text-[#777777] text-[11px] sm:text-[14px] leading-[1.7]">
+                {step.description}
+              </p>
+
             </TiltCard>
           ))}
-        </motion.div>
+        </motion.ul>
 
       </div>
     </section>

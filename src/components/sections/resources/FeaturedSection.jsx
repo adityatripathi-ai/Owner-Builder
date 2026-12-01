@@ -29,7 +29,7 @@ const briefQuestions = [
     number: "03",
     title: "What needs confirming?",
     description:
-      "List open questions for your designer, builder and local authorities.",
+      "Overall vision and direction of your project.",
   },
 ];
 

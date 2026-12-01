@@ -33,7 +33,7 @@ const About = () => {
             className="max-w-[520px]"
           >
             <p className="text-[#6F6F7E] text-[12px] sm:text-[15px] leading-[1.7]">
-              Owner Builder helps organize information. Your architect,
+              Owner Builder Software helps organize information. Your architect,
               builder, trades and other appointed professionals remain
               essential to the work and decisions on your project.
             </p>

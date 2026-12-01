@@ -58,7 +58,7 @@ const About = () => {
             transition={{ duration: 0.7 }}
           >
             <p className="text-[#7771D5] text-[12px] sm:text-[14px] font-semibold uppercase tracking-[1.5px] mb-3">
-              Meet Owner Builder
+              Meet Owner Builder Software
             </p>
 
             <h2 className="font-['Georgia',serif] text-[26px] sm:text-[30px] md:text-[34px] lg:text-[38px] font-normal leading-[1.15] text-[#303030] max-w-[430px]">
@@ -75,7 +75,7 @@ const About = () => {
           >
             <p className="text-[#666666] text-[12px] sm:text-[15px] leading-[1.7]">
               A house is built through many connected decisions.
-              Owner Builder is a construction and real-estate project
+              Owner Builder Software is a construction and real-estate project
               platform that gives those decisions a home — from plans to the first
               estimate to the final punch list.{" "}
               {/* <span className="font-bold">Got real questions?</span> */}

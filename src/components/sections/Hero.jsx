@@ -340,7 +340,7 @@ const Hero = () => {
                         className="text-[#666666] text-[12px] sm:text-[15px] leading-[1.7] mt-3 sm:mt-4 max-w-[340px]"
                       >
                         Bring your plans, people and decisions together. Owner
-                        Builder helps you coordinate the details, so you can move
+                        Builder Software helps you coordinate the details, so you can move
                         through your build with clarity.
                       </motion.p>
 
@@ -380,7 +380,7 @@ const Hero = () => {
                             <span className="pointer-events-none absolute inset-y-0 -left-full w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-700 group-hover/btn:translate-x-[450%]" />
 
                             <span className="relative z-10">
-                              Let's Collaborate
+                              Start Building
                             </span>
 
                             <motion.span
@@ -423,7 +423,7 @@ const Hero = () => {
                     delay: 1.5,
                     ease: [0.22, 1, 0.36, 1],
                   }}
-                  className="absolute z-10 overflow-hidden bottom-4 sm:bottom-4 left-3 right-3 sm:left-6 sm:right-6 min-h-[30px] bg-white/95 rounded-full origin-left flex items-center px-3 py-2 shadow-md"
+                  className="absolute z-10 overflow-hidden bottom-4 sm:bottom-4 left-3 sm:left-6 w-[85%] sm:w-[50%] min-h-[30px] bg-white/95 rounded-full origin-left flex items-center px-3 py-2 shadow-md"
                 >
 
                   {/* MOVING LIGHT */}

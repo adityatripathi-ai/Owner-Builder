@@ -39,7 +39,7 @@ const StorySection = () => {
             </p>
 
             <p className="text-[#666666] text-[11px] sm:text-[15px] leading-[1.7] mt-4">
-              Owner Builder brings these practical needs into a project-centered platform. Its focus is the day-to-day organization of residential building—from early preparation and trade coordination through records and completion.
+              Owner Builder Software brings these practical needs into a project-centered platform. Its focus is the day-to-day organization of residential building—from early preparation and trade coordination through records and completion.
             </p>
 
             <p className="text-[#666666] text-[11px] sm:text-[15px] leading-[1.7] mt-4">

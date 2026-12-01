@@ -32,7 +32,7 @@ const processSteps = [
   {
     icon: featureIcon4,
     stage: "BUILDER ASSISTANT",
-    title: "Need Help Building?",
+    title: "Got Questions?",
     description:
       "Ask The Builder Right in your pocket. Get quick answers, helpful guidance, and updates throughout your build.",
   },

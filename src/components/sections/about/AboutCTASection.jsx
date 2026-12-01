@@ -30,7 +30,7 @@ const AboutCTASection = () => {
             </h2>
 
             <p className="text-white/80 text-[12px] sm:text-[15px] leading-[1.7] mt-4 max-w-[650px]">
-              Let’s explore how Owner Builder can help you organize what comes next.
+              Let’s explore how Owner Builder Software can help you organize what comes next.
             </p>
           </motion.div>
 

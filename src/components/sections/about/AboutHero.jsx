@@ -65,7 +65,7 @@ const AboutHero = () => {
           transition={{ duration: 0.9 }}
           className="text-[#7771D5] text-[10px] sm:text-[14px] font-semibold uppercase tracking-[1.5px] mb-8 sm:mb-10 lg:mb-12"
         >
-          HOME / ABOUT OWNER BUILDER
+          HOME / ABOUT OWNER BUILDER SOFTWARE
         </motion.p>
 
         {/* HERO CONTENT */}
@@ -108,7 +108,7 @@ const AboutHero = () => {
               transition={{ delay: 1.1, duration: 0.7 }}
               className="mt-4 text-[#666666] text-[12px] min-[480px]:text-[11px] sm:text-[15px] leading-[1.7] max-w-[390px]"
             >
-              Owner Builder exists to make the coordination of a
+              Owner Builder Software exists to make the coordination of a
               house-building project easier to understand, easier
               to organize and easier to follow through.
             </motion.p>

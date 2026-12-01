@@ -6,7 +6,7 @@ const faqItems = [
   {
     question: "Is Owner Builder a construction company?",
     answer:
-      "Owner Builder is a project coordination platform. It helps you organize building information; your appointed professionals remain responsible for design, construction and local requirements.",
+      "Owner Builder Software is a project coordination platform. It helps you organize building information; your appointed professionals remain responsible for design, construction and local requirements.",
   },
   {
     question: "What can I manage in one project?",

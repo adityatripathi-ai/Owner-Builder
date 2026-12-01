@@ -62,7 +62,7 @@ const ServicesCTASection = () => {
                   transition-colors duration-300
                 "
               >
-                Explore Our Approach
+                Start Building
                 <span>↗</span>
               </button>
             </motion.div>

@@ -31,7 +31,7 @@ const CTASection = () => {
             </h2>
 
             <p className="text-white/60 text-[12px] sm:text-[15px] mt-3 leading-[1.7] max-w-[700px]">
-              Tell us where you are in your building journey. Let’s explore how Owner Builder can help you organize what comes next.
+              Tell us where you are in your building journey. Let’s explore how Owner Builder Software can help you organize what comes next.
             </p>
           </div>
 

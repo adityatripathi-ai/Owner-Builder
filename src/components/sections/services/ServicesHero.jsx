@@ -95,7 +95,7 @@ const ServicesHero = () => {
               transition={{ delay: 1.0, duration: 0.7 }}
               className="text-[#777777] text-[12px] sm:text-[15px] leading-[1.7] mt-6 max-w-[500px]"
             >
-              Simplify the way you coordinate your build. Owner Builder brings
+              Simplify the way you coordinate your build. Owner Builder Software brings
               project information, costs, people and paperwork into a connected
               set of practical tools.
             </motion.p>
